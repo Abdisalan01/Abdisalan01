@@ -1,22 +1,22 @@
 ## Hi there 👋
 
-<h1 data-importer="text" align="left">Hey 👋 What's up?</h1>
+<h3 align="center">
+Full Stack Developer | UI/UX Designer | Graphic Designer
+</h3>
 
-###
+---
 
-<p data-importer="text" align="left">My name is ... and I'm a ..., from ....</p>
+🌱 Currently learning:
+- Next.js
+- PostgreSQL
+- Docker
 
-###
+💬 Ask me about
+- React
+- Node.js
+- Express
+- MongoDB
 
-<h2 data-importer="text" align="left">About me</h2>
-
-###
-
-<p data-importer="text" align="left">✨ Creating bugs since ...<br>📚 I'm currently learning ...<br>🎯 Goals: ...<br>🎲 Fun fact: ...</p>
-
-###
-
-<h2 data-importer="text" align="left">I code with</h2>
 
 ###
 
