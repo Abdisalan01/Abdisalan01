@@ -6,16 +6,19 @@ Full Stack Developer | UI/UX Designer | Graphic Designer
 
 ---
 
-🌱 Currently learning:
-- Next.js
-- PostgreSQL
-- Docker
+Currently learning:
+- Next.js 16.3
 
-💬 Ask me about
+
+Ask me about
 - React
 - Node.js
 - Express
 - MongoDB
+- PostgreSQL
+- Docker
+- Spring Boot java
+- C# 
 
 
 ###
