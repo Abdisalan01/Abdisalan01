@@ -9,7 +9,6 @@ Full Stack Developer | UI/UX Designer | Graphic Designer
 Currently learning:
 - Next.js 16.3
 
-
 Ask me about
 - React
 - Node.js
